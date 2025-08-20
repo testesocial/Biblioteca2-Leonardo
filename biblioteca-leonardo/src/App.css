@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  background: #f4efe6 url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+  background-size: cover;
+  color: #2c1810;
+}
+
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #fffaf3;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border: 2px solid #8b5e3c;
+}
+
+h1, h2 {
+  text-align: center;
+  font-family: 'Merriweather', serif;
+  color: #5a3222;
+  margin-bottom: 15px;
+}
+
+input, button {
+  margin: 6px 0;
+  padding: 10px;
+  width: calc(100% - 20px);
+  border-radius: 6px;
+  border: 1px solid #8b5e3c;
+  font-size: 15px;
+}
+
+input {
+  background: #fffdf8;
+  border: 1px solid #bfa58a;
+  color: #3b2b22;
+}
+
+button {
+  cursor: pointer;
+  background: linear-gradient(135deg, #a97449, #8b5e3c);
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #b8815d, #6b4228);
+}
+
+#catalogo {
+  margin: 20px 0;
+}
+
+.book {
+  border: 1px solid #a97449;
+  background: #fffdf8;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.book:hover {
+  transform: translateY(-2px);
+  background: #fff7eb;
+}
+
+.book h3 {
+  color: #4d2c19;
+  margin-bottom: 6px;
+}
+
+#addbook-form, #search-form {
+  margin-bottom: 15px;
+  padding: 12px;
+  background: #f7efe1;
+  border: 1px solid #c9a67a;
+  border-radius: 8px;
+}
